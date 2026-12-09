@@ -1,20 +1,20 @@
 {
-  "name": "rgbterminal",
-  "package": "rgbterminal",
-  "version": "1.0.0",
-  "title": "مكتبة rgbterminal — مكتبة rgbterminal للغة APL للغة APL",
-  "description": "مكتبة rgbterminal للغة APL. كلمات عربية للغة APL تلف حزمة rgbterminal.",
-  "entry": "rgbterminal_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rgbterminal"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rgbterminal"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rgbterminal"
+ "name": "rgbterminal",
+ "package": "rgbterminal",
+ "version": "1.0.0",
+ "title": "مكتبة rgbterminal للغة APL",
+ "description": "مكتبة rgbterminal للغة APL. كلمات عربية للغة APL تلف حزمة rgbterminal.",
+ "entry": "rgbterminal_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rgbterminal"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rgbterminal"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rgbterminal"
 }
