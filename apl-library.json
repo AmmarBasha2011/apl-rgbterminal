@@ -3,7 +3,7 @@
  "package": "rgbterminal",
  "version": "1.0.0",
  "title": "مكتبة rgbterminal للغة APL",
- "description": "مكتبة rgbterminal للغة APL. كلمات عربية للغة APL تلف حزمة rgbterminal.",
+ "description": "نصوص ملوّنة في الطرفية بأسماء عربية: 256 لونًا والألوان الكاملة.",
  "entry": "rgbterminal_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
